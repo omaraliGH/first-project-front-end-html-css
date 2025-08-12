@@ -1,0 +1,512 @@
+ @import url("https:font.googleapis.com/css2?family=Roboto:wght@300;400;900&disply=swap");
+
+
+ * {
+
+
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     color: #ffffff
+ }
+
+ body {
+     font-family: "Ropoto", sans-serif;
+ }
+
+ .container {
+     margin: 0 7rem;
+     height: 100%;
+     font-size: larger;
+     font-size: 30px;
+ }
+
+ a {
+     text-decoration: none;
+ }
+
+ ul {
+     list-style: none;
+ }
+
+ #home {
+     height: 100vh;
+
+     background: #7533df;
+     color: #ffffff;
+
+ }
+
+ nav {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 25px 0;
+ }
+
+ nav .container {
+     width: 50px;
+ }
+
+ nav .logo {
+     width: 250px;
+ }
+
+ nav ul {
+     display: flex;
+     align-items: center;
+ }
+
+ nav ul a {
+     color: #ffffff;
+     padding: 20px;
+
+ }
+
+ #home .content {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     height: 70% vh;
+ }
+
+ #home .content img {
+     animation: animation1 1s ease-out;
+
+ }
+
+ #home.content.content-text h1 {
+     font-size: 40px;
+     font-weight: 900px;
+     ;
+     margin-bottom: 10px;
+
+
+
+ }
+
+ #home.content.content-text h1 span {
+     font-size: 70px;
+
+ }
+
+ #home.content.content-text h1 p {
+     font-weight: 500;
+     margin-bottom: 30px;
+     line-height: 1.4;
+     width: 60%;
+
+ }
+
+ .btn {
+     font: size 14px;
+     padding: 10px 15px;
+     background-color: #a0ff08;
+     color: black
+ }
+
+ .btn:hover {
+     background-color: transparent;
+     color: #ffffff;
+     border: 1px solid #ffffff;
+
+ }
+
+ .social {
+     margin-left: 3rem;
+     animation: animation1 1s ease-out;
+ }
+
+ .social i {
+     color: #ffffff;
+     font-size: 60px;
+     margin: 10px 0;
+ }
+
+ .spero_type {
+     display: block;
+     width: 500px;
+     margin-left: 4rem;
+     animation: animation2 1s ease-out;
+
+
+ }
+
+ body {
+     background-color: #7533df;
+ }
+
+ @keyframes animation1 {
+     0% {
+         transform: translatex(500px);
+     }
+
+     100% {
+         transform: translatex(0);
+     }
+ }
+
+ @keyframes animation2 {
+     0% {
+         transform: translatey(500px);
+     }
+
+     100% {
+         transform: translatey(0);
+     }
+ }
+
+ name {
+     font-size: larger;
+     font-size: 20;
+     font-weight: 400;
+     width: 20;
+     color: rgb(255, 255, 255);
+
+
+ }
+
+ /* From Uiverse.io by Creatlydev */
+ .button {
+     cursor: pointer;
+     border: none;
+     background: #7808d0;
+     color: #fff;
+     width: 100px;
+     height: 100px;
+     border-radius: 50%;
+     overflow: hidden;
+     position: relative;
+     display: grid;
+     place-content: center;
+     transition:
+         background 300ms,
+         transform 200ms;
+     font-weight: 600;
+
+ }
+
+ .button__text {
+     position: absolute;
+     inset: 0;
+     animation: text-rotation 8s linear infinite;
+
+     >span {
+         position: absolute;
+         transform: rotate(calc(19deg * var(--index)));
+         inset: 7px;
+     }
+ }
+
+ .button__circle {
+     position: relative;
+     width: 40px;
+     height: 40px;
+     overflow: hidden;
+     background: #fff;
+     color: #7808d0;
+     border-radius: 50%;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+
+ .button__icon--copy {
+     position: absolute;
+     transform: translate(-150%, 150%);
+ }
+
+ .button:hover {
+     background: #000;
+     transform: scale(1.05);
+ }
+
+ .button:hover .button__icon {
+     color: #000;
+ }
+
+ .button:hover .button__icon:first-child {
+     transition: transform 0.3s ease-in-out;
+     transform: translate(150%, -150%);
+ }
+
+ .button:hover .button__icon--copy {
+     transition: transform 0.3s ease-in-out 0.1s;
+     transform: translate(0);
+ }
+
+ @keyframes text-rotation {
+     to {
+         rotate: 360deg;
+     }
+ }
+
+ /* From Uiverse.io by elijahgummer */
+ .radio {
+     display: flex;
+     justify-content: center;
+     gap: 10px;
+ }
+
+ .radio>input {
+     position: absolute;
+     appearance: none;
+ }
+
+ .radio>label {
+     cursor: pointer;
+     font-size: 30px;
+     position: relative;
+     display: inline-block;
+     transition: transform 0.3s ease;
+ }
+
+ .radio>label>svg {
+     fill: #666;
+     transition: fill 0.3s ease;
+ }
+
+ .radio>label::before,
+ .radio>label::after {
+     content: "";
+     position: absolute;
+     width: 6px;
+     height: 6px;
+     background-color: #ff9e0b;
+     border-radius: 50%;
+     opacity: 0;
+     transform: scale(0);
+     transition:
+         transform 0.4s ease,
+         opacity 0.4s ease;
+     animation: particle-explosion 1s ease-out;
+ }
+
+ .radio>label::before {
+     top: -15px;
+     left: 50%;
+     transform: translateX(-50%) scale(0);
+ }
+
+ .radio>label::after {
+     bottom: -15px;
+     left: 50%;
+     transform: translateX(-50%) scale(0);
+ }
+
+ .radio>label:hover::before,
+ .radio>label:hover::after {
+     opacity: 1;
+     transform: translateX(-50%) scale(1.5);
+ }
+
+ .radio>label:hover {
+     transform: scale(1.2);
+     animation: pulse 0.6s infinite alternate;
+ }
+
+ /* Star glow and animation on hover */
+ .radio>label:hover>svg {
+     fill: #ff9e0b;
+     filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+     animation: shimmer 1s ease infinite alternate;
+ }
+
+ .radio>input:checked+label>svg {
+     fill: #ff9e0b;
+     filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+     animation: pulse 0.8s infinite alternate;
+ }
+
+ .radio>input:checked+label~label>svg,
+ .radio>input:checked+label>svg {
+     fill: #ff9e0b;
+     /* Highlight the stars */
+ }
+
+ @keyframes pulse {
+     0% {
+         transform: scale(1);
+     }
+
+     100% {
+         transform: scale(1.1);
+     }
+ }
+
+ @keyframes particle-explosion {
+     0% {
+         opacity: 0;
+         transform: scale(0.5);
+     }
+
+     50% {
+         opacity: 1;
+         transform: scale(1.2);
+     }
+
+     100% {
+         opacity: 0;
+         transform: scale(0.5);
+     }
+ }
+
+ @keyframes shimmer {
+     0% {
+         filter: drop-shadow(0 0 10px rgba(255, 158, 11, 0.5));
+     }
+
+     100% {
+         filter: drop-shadow(0 0 20px rgba(255, 158, 11, 1));
+     }
+ }
+
+ .radio>input:checked+label:hover,
+ .radio>input:checked+label:hover~label {
+     fill: #e58e09;
+ }
+
+ .radio>label:hover,
+ .radio>label:hover~label {
+     fill: #ff9e0b;
+ }
+
+ .radio input:checked~label svg {
+     fill: #ffa723;
+ }
+
+ /* From Uiverse.io by elijahgummer */
+ .radio {
+     display: flex;
+     justify-content: center;
+     gap: 10px;
+ }
+
+ .radio>input {
+     position: absolute;
+     appearance: none;
+ }
+
+ .radio>label {
+     cursor: pointer;
+     font-size: 30px;
+     position: relative;
+     display: inline-block;
+     transition: transform 0.3s ease;
+ }
+
+ .radio>label>svg {
+     fill: #666;
+     transition: fill 0.3s ease;
+ }
+
+ .radio>label::before,
+ .radio>label::after {
+     content: "";
+     position: absolute;
+     width: 6px;
+     height: 6px;
+     background-color: #ff9e0b;
+     border-radius: 50%;
+     opacity: 0;
+     transform: scale(0);
+     transition:
+         transform 0.4s ease,
+         opacity 0.4s ease;
+     animation: particle-explosion 1s ease-out;
+ }
+
+ .radio>label::before {
+     top: -15px;
+     left: 50%;
+     transform: translateX(-50%) scale(0);
+ }
+
+ .radio>label::after {
+     bottom: -15px;
+     left: 50%;
+     transform: translateX(-50%) scale(0);
+ }
+
+ .radio>label:hover::before,
+ .radio>label:hover::after {
+     opacity: 1;
+     transform: translateX(-50%) scale(1.5);
+ }
+
+ .radio>label:hover {
+     transform: scale(1.2);
+     animation: pulse 0.6s infinite alternate;
+ }
+
+ /* Star glow and animation on hover */
+ .radio>label:hover>svg {
+     fill: #ff9e0b;
+     filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+     animation: shimmer 1s ease infinite alternate;
+ }
+
+ .radio>input:checked+label>svg {
+     fill: #ff9e0b;
+     filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+     animation: pulse 0.8s infinite alternate;
+ }
+
+ .radio>input:checked+label~label>svg,
+ .radio>input:checked+label>svg {
+     fill: #ff9e0b;
+     /* Highlight the stars */
+ }
+
+ @keyframes pulse {
+     0% {
+         transform: scale(1);
+     }
+
+     100% {
+         transform: scale(1.1);
+     }
+ }
+
+ @keyframes particle-explosion {
+     0% {
+         opacity: 0;
+         transform: scale(0.5);
+     }
+
+     50% {
+         opacity: 1;
+         transform: scale(1.2);
+     }
+
+     100% {
+         opacity: 0;
+         transform: scale(0.5);
+     }
+ }
+
+ @keyframes shimmer {
+     0% {
+         filter: drop-shadow(0 0 10px rgba(255, 158, 11, 0.5));
+     }
+
+     100% {
+         filter: drop-shadow(0 0 20px rgba(255, 158, 11, 1));
+     }
+ }
+
+ .radio>input:checked+label:hover,
+ .radio>input:checked+label:hover~label {
+     fill: #e58e09;
+ }
+
+ .radio>label:hover,
+ .radio>label:hover~label {
+     fill: #ff9e0b;
+ }
+
+ .radio input:checked~label svg {
+     fill: #ffa723;
+ }
+
+ /* tablet*/
